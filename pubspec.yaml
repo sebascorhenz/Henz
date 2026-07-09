@@ -1,0 +1,43 @@
+name: aruga
+description: A.R.U.G.A. - AI-Assisted Real-Time User Guidance and Analytics via ECG Wearable Device
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.1
+  fl_chart: ^0.68.0
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.2.2
+  animate_do: ^3.3.4
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.0
+  percent_indicator: ^4.2.3
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+  assets:
+    - assets/images/
+    - assets/fonts/
